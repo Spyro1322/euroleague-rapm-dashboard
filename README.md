@@ -3,9 +3,8 @@ title: Euroleague RAPM
 emoji: 🏀
 colorFrom: indigo
 colorTo: pink
-sdk: streamlit
-sdk_version: "1.60.0"
-app_file: app/streamlit_app.py
+sdk: docker
+app_port: 8501
 pinned: false
 license: mit
 ---
@@ -28,5 +27,8 @@ pre-computed Parquet artifacts only — no live model training happens in this S
 Weekly auto-refresh via GitHub Actions keeps the "current form" fit (`rapm_dash`, 2021-2025
 rolling window) up to date. `rapm_baseline` (all-time) and `rapm_eval` (hold-out, 2020-2024)
 are static reference fits.
+
+Served via a Docker Space (HF deprecated the native Streamlit SDK on 2025-04-30 in favor
+of Docker + Streamlit, see huggingface.co/docs/hub/spaces-sdks-streamlit).
 
 Source: https://github.com/Spyro1322/euroleague-rapm
