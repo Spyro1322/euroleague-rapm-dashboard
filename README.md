@@ -2,7 +2,7 @@
 title: Euroleague RAPM
 emoji: 🏀
 colorFrom: indigo
-colorTo: orange
+colorTo: pink
 sdk: streamlit
 sdk_version: "1.60.0"
 app_file: app/streamlit_app.py
