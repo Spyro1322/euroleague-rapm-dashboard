@@ -267,8 +267,8 @@ def render(warehouse_dir: str):
                if not bool(frames[0][0].set_index("bucket").loc[b, "identified"])}
     st.plotly_chart(_radar(frames, rings, "Shot-context impact (pts / 100)",
                            unidentified=unident),
-                    width='strech')
-    st.plotly_chart(_deviation_chart(frames), width='strech')
+                    width='stretch')
+    st.plotly_chart(_deviation_chart(frames), width='stretch')
 
     withheld = []
     for f, label, _, _ in frames:
@@ -282,7 +282,7 @@ def render(warehouse_dir: str):
     if withheld:
         with st.expander(f"{len(withheld)} bucket(s) withheld — why", expanded=False):
             st.dataframe(pd.DataFrame(withheld), hide_index=True,
-                         width='strech')
+                         width='stretch')
             st.caption("A missing spoke means the estimate was suppressed, not that "
                        "the value was zero.")
 
@@ -311,4 +311,4 @@ def render(warehouse_dir: str):
         st.dataframe(
             pd.DataFrame({"Bucket": [BUCKET_LABELS[b] for b in BUCKETS],
                           "League mean": lm.round(1).values}),
-            hide_index=True, width='strech')
+            hide_index=True, width='stretch')
