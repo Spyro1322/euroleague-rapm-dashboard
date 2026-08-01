@@ -1,3 +1,4 @@
 repo_token.txt
 *.pem
 .env
+.smoke_venv
