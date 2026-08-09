@@ -19,6 +19,7 @@ import streamlit as st
 
 import tab2_shotcontext
 import tab3_archetypes
+import tab4_methodology
 
 
 # Defaults to a warehouse/ beside this file; override for other layouts / HF Spaces.
@@ -120,7 +121,7 @@ def main():
     with t3:
         tab3_archetypes.render(DATA_DIR)
     with t4:
-        st.info("Methodology - coming in Week 9.")
+        tab4_methodology.render()
 
 
 if __name__ == "__main__":
