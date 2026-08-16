@@ -226,9 +226,6 @@ citable state rather than a moving target.
     st.markdown(
         """
 **Repository:** <https://github.com/Spyro1322/euroleague-rapm-dashboard>
-
-Full derivations, the complete tagging specification (Appendix A) and the
-limitations chapter are in the accompanying thesis.
 """
     )
 
